@@ -1,0 +1,134 @@
+@import url(https://fonts.google.com/share?selection.family=Montserrat:ital,wght@0,100..900;1,100..900|Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900);
+@import url(https://fonts.google.com/share?selection.family=Montserrat:ital,wght@0,100..900;1,100..900);
+
+  
+
+
+@font-face {
+    font-family: Montserrat;
+    src: url(font/Montserrat/static/Montserrat-BlackItalic.ttf);
+}
+
+@font-face {
+    font-family: roboto;
+    src: url(font/Roboto/static/Roboto-BlackItalic.ttf);
+}
+
+.card-1 {
+    background-color: #bde2e9;
+    width: 300px;
+    height: 400px;
+    border-radius: 30px;
+    font-family: 'Arial Narrow';
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    
+
+    h1 {
+
+        font-family: Montserrat;
+        font-weight: 900px;
+    }
+
+
+}
+
+
+.card-2 {
+
+    background-color: #d7b298;
+    width: 300px;
+    height: 400px;
+    border-radius: 30px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+
+    h1 {
+
+        font-family: roboto;
+        font-weight: 900px;
+    }
+
+    font-family: 'Arial Narrow';
+}
+
+.card-3 {
+    background-color: #d8e8c9;
+    width: 300px;
+    height: 400px;
+    border-radius: 30px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+
+    h1 {
+        font-family: "Open Sans", sans-serif;
+        font-weight: 900;
+    }
+
+    font-family: 'Arial Narrow';
+}
+
+
+.card-4 {
+
+    background-color: #d4ceeb;
+    width: 300px;
+    height: 400px;
+    border-radius: 30px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+
+    h1 {
+        font-family: "Playfair Display", serif;
+        font-weight: 900;
+    }
+
+    font-family: 'Arial Narrow';
+}
+
+
+.card-5 {
+    background-color: #d9d8da;
+    width: 300px;
+    height: 400px;
+    border-radius: 30px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+
+    h1 {
+        font-family: '' Arial, Arial;
+        font-weight: 900;
+    }
+
+    font-family: 'Arial Narrow';
+
+}
+
+
+
+
+.card-6 {
+
+    background-color: #faeab1;
+    width: 300px;
+    height: 400px;
+    border-radius: 30px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+
+    h1 {
+        font-family: Verdana;
+        font-weight: 900;
+    }
+
+    font-family: 'Arial Narrow';
+}
+
+
+
+div:hover{
+    zoom: 1.1;
+}
+
+
+
+
+
+
+
+
+
